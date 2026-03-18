@@ -30,5 +30,6 @@ public class level1q2 {
         } else {
             System.out.println("First element is less than last");
         }
+        sc.close();
     }
 }

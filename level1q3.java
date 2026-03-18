@@ -13,5 +13,6 @@ public class level1q3 {
         for (int i = 1; i <= 10; i++) {
             System.out.println(number + " * " + i + " = " + table[i - 1]);
         }
+        sc.close();
     }
 }

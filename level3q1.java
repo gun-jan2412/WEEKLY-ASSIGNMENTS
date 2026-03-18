@@ -33,5 +33,6 @@ public class level3q1 {
                 System.out.println(i + " -> " + freq[i]);
             }
         }
+        sc.close();
     }
 }

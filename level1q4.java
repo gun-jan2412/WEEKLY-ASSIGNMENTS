@@ -24,5 +24,6 @@ public class level1q4 {
         }
 
         System.out.println("Total = " + total);
+        sc.close();
     }
 }

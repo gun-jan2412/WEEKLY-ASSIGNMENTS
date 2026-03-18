@@ -27,5 +27,6 @@ public class level2q2 {
 
         System.out.println("Youngest: " + names[youngestIndex]);
         System.out.println("Tallest: " + names[tallestIndex]);
+        sc.close();
     }
 }

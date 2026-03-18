@@ -28,5 +28,6 @@ public class level2q3 {
 
         System.out.println("Largest = " + largest);
         System.out.println("Second Largest = " + secondLargest);
+        sc.close();
     }
 }

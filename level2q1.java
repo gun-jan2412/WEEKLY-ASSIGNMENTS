@@ -37,5 +37,6 @@ public class level2q1 {
         System.out.println("Total Bonus = " + totalBonus);
         System.out.println("Total Old Salary = " + totalOldSalary);
         System.out.println("Total New Salary = " + totalNewSalary);
+        sc.close();
     }
 }

@@ -18,5 +18,6 @@ public class level1q1 {
                 System.out.println("The student with the age " + ages[i] + " cannot vote");
             }
         }
+        sc.close();
     }
 }
